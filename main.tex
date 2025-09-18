@@ -1,0 +1,43 @@
+% !TEX TS-program = pdflatex
+% !TEX options = -shell-escape
+
+
+\documentclass{article}
+
+\title{plantuml-minimal}
+\author{Konstantin Läufer}
+\date{September 2025}
+
+\usepackage{plantuml}
+\usepackage{shellesc}
+\usepackage{verbatim}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+asdf
+
+% \begin{figure}[h]
+%   \centering
+%   \begin{plantuml}
+%   @startuml
+%   Alice -> Bob: Hello
+%   Bob --> Alice: Hi!
+%   @enduml
+%   \end{plantuml}
+%   \caption{A PlantUML sequence diagram.}
+% \end{figure}
+
+
+\ShellEscape{curl -s "https://get.sdkman.io" | bash > test.txt}
+\verbatiminput{test.txt}
+
+\ShellEscape{uname -a  > test.txt}
+\verbatiminput{test.txt}
+
+asdfsadf
+
+\end{document}
