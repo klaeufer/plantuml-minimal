@@ -1,0 +1,13 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+title System Context diagram for a Simple System
+
+Person(user, "User", "A user of the system")
+System(mySystem, "My System", "Provides core functionality")
+System_Ext(externalSystem, "External System", "A system My System interacts with")
+
+Rel(user, mySystem, "Uses")
+Rel(mySystem, externalSystem, "Communicates with")
+
+@enduml
